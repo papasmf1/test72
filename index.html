@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>김개발 | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <a class="navbar__brand" href="#top">김개발</a>
+        <button class="navbar__toggle" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="navbar__links">
+          <li><a href="#about">소개</a></li>
+          <li><a href="#skills">기술</a></li>
+          <li><a href="#experience">경력</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+          <li><a href="#contact">연락</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="테마 전환">
+          <span class="theme-toggle__icon">🌙</span>
+        </button>
+      </nav>
+      <section class="hero" id="top">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Software Engineer · Full-Stack</p>
+          <h1>사람과 데이터를 연결하는 개발자, 김개발입니다.</h1>
+          <p class="hero__summary">
+            클라우드 기반의 백엔드 설계와 데이터 시각화 경험을 바탕으로, 사용자에게 의미 있는 가치를 전달하는 서비스를 만듭니다.
+          </p>
+          <div class="hero__cta">
+            <a class="button primary" href="#projects">대표 프로젝트 보기</a>
+            <a class="button" href="mailto:hello@devkim.dev">이메일 보내기</a>
+          </div>
+        </div>
+        <div class="hero__image" aria-hidden="true">
+          <div class="gradient-border">
+            <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="프로필 이미지" />
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="about">
+        <div class="section__header">
+          <h2>소개</h2>
+          <p>문제를 파악하고 끝까지 해결하는 개발 문화를 지향합니다.</p>
+        </div>
+        <div class="about">
+          <article>
+            <h3>핵심 가치</h3>
+            <p>
+              사용자 경험을 최우선으로 고려하면서도, 안정적인 아키텍처와 반복 가능한 개발 프로세스를 구축하는 것에 강점을 가지고 있습니다.
+            </p>
+            <p>
+              협업과 커뮤니케이션을 중시하며 팀원들과의 지식 공유, 코드 리뷰, 문서화를 통해 성장하는 문화를 만들어갑니다.
+            </p>
+          </article>
+          <article>
+            <h3>관심 분야</h3>
+            <ul>
+              <li>서버리스 및 컨테이너 기반 인프라 설계</li>
+              <li>데이터 파이프라인 구축과 실시간 분석</li>
+              <li>디자인 시스템과 접근성 있는 UI 개발</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section__header">
+          <h2>기술 스택</h2>
+          <p>다양한 환경에서 제품 전체를 이해하고 개발합니다.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="chip-group">
+            <h3>언어</h3>
+            <div class="chips">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Python</span>
+              <span class="chip">Go</span>
+              <span class="chip">SQL</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <h3>프레임워크</h3>
+            <div class="chips">
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Spring Boot</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <h3>인프라</h3>
+            <div class="chips">
+              <span class="chip">AWS</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Terraform</span>
+              <span class="chip">GitHub Actions</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <h3>도구</h3>
+            <div class="chips">
+              <span class="chip">Figma</span>
+              <span class="chip">Notion</span>
+              <span class="chip">Jira</span>
+              <span class="chip">Grafana</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section__header">
+          <h2>경력</h2>
+          <p>문제 정의부터 운영까지 제품의 전 과정을 경험했습니다.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline__item">
+            <div class="timeline__date">2022.03 - 현재</div>
+            <div class="timeline__content">
+              <h3>리드 소프트웨어 엔지니어 · 이음테크</h3>
+              <ul>
+                <li>마이크로서비스 기반 데이터 수집 플랫폼 설계 및 구축</li>
+                <li>데이터 파이프라인 처리 속도를 45% 향상시킨 스트림 처리 아키텍처 도입</li>
+                <li>신규 팀 온보딩을 위한 개발 가이드 및 문서 체계화</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <div class="timeline__date">2019.02 - 2022.02</div>
+            <div class="timeline__content">
+              <h3>백엔드 엔지니어 · 넥스트플랜</h3>
+              <ul>
+                <li>고객 맞춤형 추천 시스템을 위한 API 및 데이터 모델 설계</li>
+                <li>실시간 로그 모니터링 파이프라인 구축, 주요 장애 복구 시간 60% 단축</li>
+                <li>프로덕션 환경 배포 자동화를 위한 CI/CD 파이프라인 구현</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section__header">
+          <h2>대표 프로젝트</h2>
+          <p>사용자의 문제를 해결한 실제 사례를 확인하세요.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3>InsightBoard</h3>
+              <span class="project-card__tag">데이터 시각화</span>
+            </div>
+            <p>
+              대시보드 구성 요소를 모듈화하여 고객 맞춤형 대시보드를 30분 내로 구축할 수 있도록 개선한 프로젝트입니다.
+            </p>
+            <ul>
+              <li>React 기반 UI 라이브러리와 Storybook 문서 구축</li>
+              <li>Grafana, Redshift와 연동된 실시간 데이터 피드 구현</li>
+              <li>사용자 맞춤 필터링 기능 도입으로 일간 활성 사용량 2.4배 증가</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noreferrer">라이브</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3>FlowOps</h3>
+              <span class="project-card__tag">DevOps</span>
+            </div>
+            <p>
+              데이터 파이프라인 배포를 자동화하고 운영 상태를 시각화한 내부 DevOps 솔루션입니다.
+            </p>
+            <ul>
+              <li>Terraform IaC 템플릿화로 신규 파이프라인 구축 시간 70% 단축</li>
+              <li>Slack, Jira, Datadog 통합 알림 플로우 설계</li>
+              <li>GitHub Actions 기반 QA 자동화 및 머지 전략 확립</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noreferrer">라이브</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3>CareBridge</h3>
+              <span class="project-card__tag">헬스케어</span>
+            </div>
+            <p>
+              원격 진료 예약과 환자 관리 경험을 단일 플랫폼으로 통합한 의료 SaaS 제품입니다.
+            </p>
+            <ul>
+              <li>Next.js 기반 SSR 페이지로 SEO 성능 30% 향상</li>
+              <li>HIPAA 컴플라이언스를 충족하는 보안 아키텍처 설계</li>
+              <li>사용자 설문을 통한 UX 개선으로 예약 전환율 18% 증가</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noreferrer">라이브</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section__header">
+          <h2>연락</h2>
+          <p>프로젝트 협업이나 기술 상담이 필요하시면 편하게 연락주세요.</p>
+        </div>
+        <div class="contact">
+          <div class="contact__card">
+            <h3>이메일</h3>
+            <a href="mailto:hello@devkim.dev">hello@devkim.dev</a>
+          </div>
+          <div class="contact__card">
+            <h3>소셜</h3>
+            <ul>
+              <li><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="https://velog.io" target="_blank" rel="noreferrer">Velog</a></li>
+            </ul>
+          </div>
+          <div class="contact__card">
+            <h3>뉴스레터</h3>
+            <form class="contact__form">
+              <label for="email">새 글을 이메일로 받아보세요</label>
+              <div class="form-group">
+                <input type="email" id="email" placeholder="name@example.com" required />
+                <button type="submit" class="button primary">구독</button>
+              </div>
+              <p class="helper">언제든지 구독을 취소할 수 있습니다.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="current-year"></span> Kim Developer. 모든 권리 보유.</p>
+      <div class="site-footer__links">
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://velog.io" target="_blank" rel="noreferrer">Blog</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
